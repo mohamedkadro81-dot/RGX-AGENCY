@@ -79,69 +79,69 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="services" className="py-24 bg-card">
+      <section id="services" className="py-16 bg-card">
         <div className="container">
-          <div className="text-center mb-16">
-            <h2 className={`text-4xl md:text-5xl font-bold mb-4 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
-              خدماتنا المتميزة
+          <div className="text-center mb-12">
+            <h2 className={`text-3xl md:text-4xl font-bold mb-3 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
+              خدماتنا
             </h2>
-            <div className="w-20 h-1 bg-accent mx-auto gold-line-animated"></div>
+            <div className="w-16 h-1 bg-accent mx-auto gold-line-animated"></div>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-3 gap-6">
             {/* Service 1 */}
             <div className={`group transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-1' : 'opacity-0'}`}>
-              <div className="bg-background rounded-lg p-8 hover-lift h-full">
-                <div className="mb-6 flex justify-center">
-                  <div className="w-24 h-24 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
+              <div className="bg-background rounded-lg p-6 hover-lift h-full">
+                <div className="mb-4 flex justify-center">
+                  <div className="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
                     <img 
                       src="https://d2xsxph8kpxj0f.cloudfront.net/310519663693440045/UB94rTFUBqdBWDhdp4c3C5/social-media-service-nCvJMAm2atqs2DiuYkiUoE.webp"
                       alt="Social Media"
-                      className="w-20 h-20 object-contain"
+                      className="w-16 h-16 object-contain"
                     />
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4 text-center">التسويق عبر السوشيال ميديا</h3>
-                <p className="text-muted-foreground text-center">
-                  إدارة احترافية لحساباتك على جميع منصات التواصل الاجتماعي مع محتوى جذاب وفعال
+                <h3 className="text-lg font-bold mb-2 text-center">السوشيال ميديا</h3>
+                <p className="text-sm text-muted-foreground text-center">
+                  إدارة احترافية لحساباتك مع محتوى جذاب وفعال
                 </p>
               </div>
             </div>
 
             {/* Service 2 */}
             <div className={`group transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-2' : 'opacity-0'}`}>
-              <div className="bg-background rounded-lg p-8 hover-lift h-full">
-                <div className="mb-6 flex justify-center">
-                  <div className="w-24 h-24 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
+              <div className="bg-background rounded-lg p-6 hover-lift h-full">
+                <div className="mb-4 flex justify-center">
+                  <div className="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
                     <img 
                       src="https://d2xsxph8kpxj0f.cloudfront.net/310519663693440045/UB94rTFUBqdBWDhdp4c3C5/branding-service-QKr3YKBhv3vk8ojW3SjyuZ.webp"
                       alt="Branding"
-                      className="w-20 h-20 object-contain"
+                      className="w-16 h-16 object-contain"
                     />
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4 text-center">بناء العلامات التجارية</h3>
-                <p className="text-muted-foreground text-center">
-                  نصمم هويات بصرية قوية وفريدة تعكس قيم علامتك التجارية وتميزك عن المنافسين
+                <h3 className="text-lg font-bold mb-2 text-center">بناء العلامات</h3>
+                <p className="text-sm text-muted-foreground text-center">
+                  هويات بصرية قوية وفريدة تعكس قيمتك
                 </p>
               </div>
             </div>
 
             {/* Service 3 */}
             <div className={`group transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-3' : 'opacity-0'}`}>
-              <div className="bg-background rounded-lg p-8 hover-lift h-full">
-                <div className="mb-6 flex justify-center">
-                  <div className="w-24 h-24 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
+              <div className="bg-background rounded-lg p-6 hover-lift h-full">
+                <div className="mb-4 flex justify-center">
+                  <div className="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center group-hover:bg-accent/20 transition-all duration-300">
                     <img 
                       src="https://d2xsxph8kpxj0f.cloudfront.net/310519663693440045/UB94rTFUBqdBWDhdp4c3C5/digital-marketing-service-eLYWBevy9N4fAuM53W2XbU.webp"
                       alt="Digital Marketing"
-                      className="w-20 h-20 object-contain"
+                      className="w-16 h-16 object-contain"
                     />
                   </div>
                 </div>
-                <h3 className="text-2xl font-bold mb-4 text-center">التسويق الإلكتروني</h3>
-                <p className="text-muted-foreground text-center">
-                  استراتيجيات تسويقية متقدمة تزيد من وعي العملاء بعلامتك وتحقق نتائج قابلة للقياس
+                <h3 className="text-lg font-bold mb-2 text-center">التسويق الرقمي</h3>
+                <p className="text-sm text-muted-foreground text-center">
+                  استراتيجيات متقدمة تحقق نتائج قابلة للقياس
                 </p>
               </div>
             </div>
@@ -150,10 +150,10 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-24 relative overflow-hidden">
+      <section id="about" className="py-12 relative overflow-hidden">
         {/* Background */}
         <div 
-          className="absolute inset-0 z-0 opacity-30"
+          className="absolute inset-0 z-0 opacity-20"
           style={{
             backgroundImage: 'url(https://d2xsxph8kpxj0f.cloudfront.net/310519663693440045/UB94rTFUBqdBWDhdp4c3C5/about-bg-mes7REmW2ZfpuqPRBoYXMS.webp)',
             backgroundSize: 'cover',
@@ -162,94 +162,52 @@ export default function Home() {
         ></div>
 
         <div className="container relative z-10">
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className={`text-4xl md:text-5xl font-bold mb-8 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
+          <div className="max-w-2xl mx-auto text-center">
+            <h2 className={`text-3xl md:text-4xl font-bold mb-4 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
               من نحن
             </h2>
-            <div className="w-20 h-1 bg-accent mx-auto mb-8 gold-line-animated"></div>
-            <p className={`text-lg text-muted-foreground mb-6 transition-all duration-700 delay-200 ${isLoaded ? 'animate-fade-in-up stagger-2' : 'opacity-0'}`}>
-              RGX AGENCY هي وكالة تسويق رقمية متخصصة في بناء العلامات التجارية القوية وإدارة حسابات التواصل الاجتماعي بكفاءة عالية. نحن نؤمن بأن كل علامة تجارية تستحق أن تُسمع وترى بشكل واضح في السوق الرقمي.
-            </p>
-            <p className={`text-lg text-muted-foreground transition-all duration-700 delay-300 ${isLoaded ? 'animate-fade-in-up stagger-3' : 'opacity-0'}`}>
-              فريقنا من الخبراء يعمل بشغف لتحويل رؤيتك إلى واقع ملموس من خلال استراتيجيات مبتكرة وتنفيذ احترافي.
+            <div className="w-16 h-1 bg-accent mx-auto mb-6 gold-line-animated"></div>
+            <p className={`text-base text-muted-foreground transition-all duration-700 delay-200 ${isLoaded ? 'animate-fade-in-up stagger-2' : 'opacity-0'}`}>
+              وكالة تسويق رقمية متخصصة في بناء العلامات التجارية القوية وإدارة حسابات التواصل الاجتماعي. فريقنا يعمل على تحويل رؤيتك إلى واقع ملموس.
             </p>
           </div>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 bg-card">
+      <section id="contact" className="py-16 bg-card">
         <div className="container">
-          <div className="text-center mb-16">
-            <h2 className={`text-4xl md:text-5xl font-bold mb-4 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
+          <div className="text-center mb-12">
+            <h2 className={`text-3xl md:text-4xl font-bold mb-3 transition-all duration-700 ${isLoaded ? 'animate-fade-in-up' : 'opacity-0'}`}>
               تواصل معنا
             </h2>
-            <div className="w-20 h-1 bg-accent mx-auto gold-line-animated"></div>
+            <div className="w-16 h-1 bg-accent mx-auto gold-line-animated"></div>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-3xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6 max-w-2xl mx-auto mb-12">
             {/* Email */}
             <div className={`text-center transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-1' : 'opacity-0'}`}>
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4 group hover:bg-accent/20 transition-all duration-300 cursor-pointer">
-                <Mail className="w-8 h-8 text-accent" />
+              <div className="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-3 hover:bg-accent/20 transition-all duration-300 cursor-pointer">
+                <Mail className="w-6 h-6 text-accent" />
               </div>
-              <h3 className="font-bold mb-2">البريد الإلكتروني</h3>
-              <p className="text-muted-foreground">info@rgxagency.com</p>
+              <p className="text-sm text-muted-foreground">info@rgxagency.com</p>
             </div>
 
             {/* Phone */}
             <div className={`text-center transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-2' : 'opacity-0'}`}>
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4 group hover:bg-accent/20 transition-all duration-300 cursor-pointer">
-                <Phone className="w-8 h-8 text-accent" />
+              <div className="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-3 hover:bg-accent/20 transition-all duration-300 cursor-pointer">
+                <Phone className="w-6 h-6 text-accent" />
               </div>
-              <h3 className="font-bold mb-2">الهاتف</h3>
-              <p className="text-muted-foreground">+966 50 123 4567</p>
+              <p className="text-sm text-muted-foreground">+966 50 123 4567</p>
             </div>
 
             {/* Location */}
             <div className={`text-center transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-3' : 'opacity-0'}`}>
-              <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4 group hover:bg-accent/20 transition-all duration-300 cursor-pointer">
-                <MapPin className="w-8 h-8 text-accent" />
+              <div className="w-14 h-14 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-3 hover:bg-accent/20 transition-all duration-300 cursor-pointer">
+                <MapPin className="w-6 h-6 text-accent" />
               </div>
-              <h3 className="font-bold mb-2">الموقع</h3>
-              <p className="text-muted-foreground">الرياض، المملكة العربية السعودية</p>
+              <p className="text-sm text-muted-foreground">الرياض، السعودية</p>
             </div>
-          </div>
-
-          {/* Contact Form */}
-          <div className={`mt-16 max-w-2xl mx-auto transition-all duration-700 ${isLoaded ? 'animate-fade-in-up stagger-4' : 'opacity-0'}`}>
-            <form className="bg-background rounded-lg p-8 space-y-6">
-              <div>
-                <label className="block text-sm font-medium mb-2">الاسم</label>
-                <input 
-                  type="text" 
-                  className="w-full bg-card border border-border rounded-lg px-4 py-3 text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-accent transition-all duration-300"
-                  placeholder="أدخل اسمك"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium mb-2">البريد الإلكتروني</label>
-                <input 
-                  type="email" 
-                  className="w-full bg-card border border-border rounded-lg px-4 py-3 text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-accent transition-all duration-300"
-                  placeholder="أدخل بريدك الإلكتروني"
-                />
-              </div>
-              <div>
-                <label className="block text-sm font-medium mb-2">الرسالة</label>
-                <textarea 
-                  rows={5}
-                  className="w-full bg-card border border-border rounded-lg px-4 py-3 text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-accent transition-all duration-300"
-                  placeholder="أدخل رسالتك"
-                ></textarea>
-              </div>
-              <Button 
-                type="submit"
-                className="w-full bg-accent text-accent-foreground hover:bg-accent/90 hover-lift"
-              >
-                إرسال الرسالة
-              </Button>
-            </form>
           </div>
         </div>
       </section>
