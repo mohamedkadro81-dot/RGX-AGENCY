@@ -15,8 +15,7 @@ export default function Home() {
       <nav className={`fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-border transition-all duration-300 ${isLoaded ? 'opacity-100' : 'opacity-0'}`}>
         <div className="container flex items-center justify-between h-16">
           <div className="flex items-center gap-2">
-            <div className="text-2xl font-bold text-accent">RGX</div>
-            <span className="text-xs text-muted-foreground">AGENCY</span>
+            <div className="text-2xl font-bold text-accent">RGX <span className="text-sm text-muted-foreground">AGENCY</span></div>
           </div>
           <div className="hidden md:flex items-center gap-8">
             <a href="#services" className="text-sm hover-gold">الخدمات</a>
@@ -44,8 +43,9 @@ export default function Home() {
         <div className="container relative z-10 flex flex-col items-center justify-center text-center">
           {/* Logo Animation */}
           <div className={`mb-8 transition-all duration-700 ${isLoaded ? 'animate-rotate-in' : 'opacity-0'}`}>
-            <div className="w-32 h-32 mx-auto flex items-center justify-center">
+            <div className="w-full mx-auto flex items-center justify-center flex-col">
               <div className="text-6xl font-bold text-accent animate-float">RGX</div>
+              <div className="text-xl text-muted-foreground animate-float" style={{ animationDelay: '0.1s' }}>AGENCY</div>
             </div>
           </div>
 
